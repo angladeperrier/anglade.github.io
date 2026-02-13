@@ -1,0 +1,25 @@
+{
+  "centris": {
+    "search_urls": [
+      "https://www.centris.ca/fr/propriete~a-vendre~montreal?view=Thumbnail"
+    ]
+  },
+  "agent": {
+    "polling_interval_minutes": 120,
+    "max_listings_per_run": 25,
+    "output_dir": "outputs"
+  },
+  "assumptions": {
+    "default_area_sqft": 3000,
+    "annual_rent_per_sqft": 32,
+    "vacancy_rate": 0.08,
+    "operating_expense_ratio": 0.30,
+    "down_payment_ratio": 0.30,
+    "interest_rate": 0.065,
+    "amortization_years": 25
+  },
+  "thresholds": {
+    "min_cap_rate": 0.06,
+    "min_cash_on_cash": 0.08
+  }
+}
