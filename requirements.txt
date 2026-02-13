@@ -1,0 +1,1 @@
+# Dépendances externes optionnelles: aucune obligatoire (stdlib uniquement).
